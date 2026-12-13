@@ -2,6 +2,14 @@
 
 <div align="center">
 
+## Visual Preview
+
+<div align="center">
+  <img src="assets/engulfing-zone-ea-banner.png" alt="Engulfing Zone EA — XAUUSD M5 visual banner" width="100%">
+  <br>
+  <sub>Conceptual project artwork — not a live signal or performance result.</sub>
+</div>
+
 ![MetaTrader 5](https://img.shields.io/badge/Platform-MetaTrader%205-blue?style=for-the-badge&logo=metatrader5)
 ![MQL5](https://img.shields.io/badge/Language-MQL5-orange?style=for-the-badge)
 ![XAUUSD](https://img.shields.io/badge/Symbol-XAUUSD%20(Gold)-gold?style=for-the-badge)
